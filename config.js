@@ -1,11 +1,9 @@
-/* Configurazione Firebase del progetto "mambafc".
-   Copiala da: Console Firebase > Impostazioni progetto > Le tue app > App web > Configurazione SDK.
-   Questi valori NON sono segreti: la sicurezza la fanno le regole di Firestore. */
+/* Configurazione Firebase del progetto "mambafc" (non è un dato segreto: la sicurezza la fanno le regole di Firestore). */
 window.FIREBASE_CONFIG = {
-  apiKey: "",
+  apiKey: "AIzaSyCqu2mxQJFrOEkC5ew7rg75WFfcMFxaIi8",
   authDomain: "mambafc.firebaseapp.com",
   projectId: "mambafc",
   storageBucket: "mambafc.firebasestorage.app",
-  messagingSenderId: "",
-  appId: ""
+  messagingSenderId: "914933348068",
+  appId: "1:914933348068:web:fab63d24fa75e8de1e1ef1"
 };
